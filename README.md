@@ -52,7 +52,6 @@ I am a Computer Engineer based in **Istanbul, Türkiye**, focused on building pr
 ## 📊 GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aliberdankrsy&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=aliberdankrsy&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
@@ -62,4 +61,3 @@ I am a Computer Engineer based in **Istanbul, Türkiye**, focused on building pr
 
 - Refining Android app architecture (MVVM / Clean Architecture separation) and UI polish
 - Exploring **Kotlin Multiplatform (KMP)** for shared logic across platforms
-- Building stronger portfolio repositories with clear `README.md` documentation, architecture notes, and screenshots/GIFs
