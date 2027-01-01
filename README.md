@@ -7,7 +7,7 @@
   <a href="https://play.google.com/store/apps/dev?id=5801614806282271330" target="_blank">
     <img src="https://img.shields.io/badge/Google_Play-Developer_Page-3DDC84?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play Developer Page"/>
   </a>
-  <a href="https://www.linkedin.com/in/[LINKEDIN-KULLANICI-ADINIZ]" target="_blank">
+  <a href="https://www.linkedin.com/in/aliberdankarasoy" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:[berdankarasoy@gmail.com]">
